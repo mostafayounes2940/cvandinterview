@@ -1,0 +1,17 @@
+{
+  "name": "mostafa-interview-studio",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "start": "node scripts/serve.mjs",
+    "queue": "node scripts/queue-status.mjs",
+    "check:progress": "node scripts/validate-progress.mjs"
+  }
+}
