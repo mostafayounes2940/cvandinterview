@@ -12,6 +12,8 @@
     "test": "node --test",
     "start": "node scripts/serve.mjs",
     "queue": "node scripts/queue-status.mjs",
-    "check:progress": "node scripts/validate-progress.mjs"
+    "check:progress": "node scripts/validate-progress.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "preview:pages": "node scripts/serve.mjs --pages"
   }
 }

@@ -22,3 +22,7 @@ Existing live managed Site remains separate from GitHub and unchanged by this im
 4. If cross-device sync is requested, design it explicitly; do not promise it from repository storage.
 
 Read `docs/VALIDATION.md` for what the checks establish and what still needs human review.
+
+## GitHub Pages preparation — 2026-12-08
+
+Owner approved publishing existing professional preparation details and made the repository public. Root Pages entry, content loader, build command and `.nojekyll` are prepared. Target configuration: main / root. Live publication is pending settings activation and verified deployment; preparation alone is not publication. Local progress is unchanged and not automatically synchronized across devices. The root page requests noindex; this is not access control.

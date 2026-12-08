@@ -9,3 +9,7 @@ Schema: export `app: "mostafa-interview-studio"`, `version: 1`; entries keyed by
 Actual exports contain personal notes. Store them privately outside this repository. `progress/example.json` is an empty example only. Optional check: `npm run check:progress -- /absolute/path/to/export.json`; it does not print notes. The browser importer remains the authoritative runtime import path.
 
 Future authenticated cross-device synchronization would require a separately designed backend and migration; it is not implemented by this repository setup.
+
+## GitHub Pages migration
+
+The GitHub Pages URL has a different origin from the managed Site and localhost. Export a progress backup on the old site, open the Pages site, then import it. Subsequent use of the same Pages URL/browser profile preserves progress locally. A different device/browser requires another transfer. No progress is uploaded to GitHub or sent to a server by this migration.

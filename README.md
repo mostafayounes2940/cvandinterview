@@ -35,6 +35,12 @@ Imported baseline: 245 main questions, 1,044 answered follow-ups per language, 3
 
 GitHub preserves committed code, content and documentation. Commit and push meaningful milestones; verify the remote commit before saying work is backed up. Browser progress is stored separately in localStorage, **not synced by GitHub**. Use the site's “حفظ ونقل التقدم” export/import feature for backups or device transfers.
 
-Existing live site: https://mostafa-interview-studio.moyo4691.chatgpt.site (owner access). This repository is private. A push does not automatically redeploy that site. No hosted AI agent, cloud database, GitHub Actions or automatic synchronization is configured.
+Existing live site: https://mostafa-interview-studio.moyo4691.chatgpt.site (owner access). The owner authorized public access to the existing professional preparation content on 2026-12-08. A push does not automatically redeploy that site. No hosted AI agent, cloud database, custom GitHub Actions workflow or automatic progress synchronization is configured.
 
 The separate application-tracking Excel workflow is outside this site's current scope. Raw CVs, personal progress exports, recruiter messages and employment documents are not part of this repository.
+
+## GitHub Pages
+
+Run `npm run build:pages` after editing UI/content and commit the generated root `index.html` along with the sources. Set Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save. The root entry loads canonical JSON and the unchanged application runtime using relative paths, so the project URL works without a custom domain. `.nojekyll` preserves the static files. Publication still requires Pages to be enabled and its deployment to succeed.
+
+GitHub Pages is public, even when the owner does not share its URL. The noindex directive requests search engines not to index it; it is not access control. Export/import progress when switching from the old site or between devices.
