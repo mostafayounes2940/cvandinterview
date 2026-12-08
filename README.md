@@ -44,3 +44,5 @@ The separate application-tracking Excel workflow is outside this site's current 
 Run `npm run build:pages` after editing UI/content and commit the generated root `index.html` along with the sources. Set Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save. The root entry loads canonical JSON and the unchanged application runtime using relative paths, so the project URL works without a custom domain. `.nojekyll` preserves the static files. Publication still requires Pages to be enabled and its deployment to succeed.
 
 GitHub Pages is public, even when the owner does not share its URL. The noindex directive requests search engines not to index it; it is not access control. Export/import progress when switching from the old site or between devices.
+
+Live GitHub Pages site (verified 2026-12-08): https://mostafayounes2940.github.io/cvandinterview/

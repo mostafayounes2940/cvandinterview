@@ -24,3 +24,5 @@ The repository is now public by the owner's choice. Run `npm run build:pages`, c
 The root loader fetches `content/interview-data.json`, then starts `web/app.js`. Relative asset paths support the repository prefix. Build-derived query versions refresh content and UI together. No custom workflow or separate artifact branch is required. The managed Site above remains unchanged and independent.
 
 For testing, `npm run preview:pages` serves the repository root locally. Do not put private files in the public repository or publishing source. The root noindex meta is a search-engine request, not privacy. GitHub Pages is public and does not synchronize browser progress; use manual export/import across origins/devices. Enabling Pages is a separate settings action; do not claim that preparing files has enabled or deployed it.
+
+Verified deployment: 2026-12-08, https://mostafayounes2940.github.io/cvandinterview/, content commit `a93adb85d5a96e8d48540d81ff4db1e0e9735624`. Page and content loaded successfully in a browser. Pages was already enabled by verification time.

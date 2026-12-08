@@ -11,3 +11,5 @@ Recovered version 3 from the saved standalone site and research checkpoint. Pres
 ## 2026-12-08 — GitHub Pages preparation
 
 Added reproducible root entry, cache-versioned canonical content loader and no-Jekyll marker. Preserved the original runtime/content/fonts and local progress schema. Owner approved public professional content. Pages activation and verified live deployment remain separate from this source commit.
+
+GitHub Pages verified live at https://mostafayounes2940.github.io/cvandinterview/ from content commit `a93adb85d5a96e8d48540d81ff4db1e0e9735624`. Browser checks confirmed loaded questions, answers and progress transfer controls. No cloud progress sync was added.
